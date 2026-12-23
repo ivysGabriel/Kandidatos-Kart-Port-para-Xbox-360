@@ -1,0 +1,14 @@
+Kandidatos Kart
+
+Corrida de kart caótica com os candidatos mais famosos da política brasileira. Escolha seu piloto entre 10 personagens, acelere por 10 pistas cheias de rampas, atalhos e obstáculos, pegue armas pelo caminho e tire os rivais da pista. Dispute o campeonato, bata recordes no contra o relógio ou desafie um amigo no modo Versus em tela dividida.
+
+Gênero: Corrida / Kart
+Jogadores: 1 a 2 (tela dividida)
+Modos: Campeonato, Corrida rápida, Contra o relógio, Versus
+Pistas: 10
+Personagens: 10
+Resolução: 720p
+Desenvolvedor do original: Kandidatos Kart (Unity, PC)
+Versão Xbox 360: port homebrew com engine própria em C++ (xsdk)
+Title ID: 4B4B3630
+Versão: 0.1
